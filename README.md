@@ -47,8 +47,6 @@ A collection of networking labs covering:
 - 🔄 Linux Administration
 - ⏳ Network Automation with Python
 - ⏳ Cybersecurity Fundamentals
-- ⏳ Docker
-- ⏳ Bash Scripting
 - ⏳ Cloud Networking
 
 ---
